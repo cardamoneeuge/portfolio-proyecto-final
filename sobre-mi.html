@@ -4,16 +4,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="Conoce mi formación y conocimientos.">
 
-   
-<title>Sobre mí | María Eugenia</title>
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sobre mí | María Eugenia">
+    <meta property="og:description" content="Conoce mi formación y conocimientos.">
 
-<!-- Tipografía Inter -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Sobre mí | María Eugenia</title>
 
-<!-- CSS del portfolio -->
-<link rel="stylesheet" href="css/main.css">
+
+    <!-- Tipo -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="css/main.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
 
 </head>
 
@@ -27,12 +36,17 @@
                 MARÍA EUGENIA
             </a>
 
-            <nav class="menu">
-                <a href="index.html">Inicio</a>
-                <a href="sobre-mi.html">Sobre mí</a>
-                <a href="index.html#proyectos">Proyectos</a>
-                <a href="index.html#contacto">Contacto</a>
+
+            <!-- Menú de navegación  -->
+            <nav class="menu" aria-label="Menú principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="sobre-mi.html" aria-current="page">Sobre mí</a></li>
+                    <li><a href="index.html#proyectos">Proyectos</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
             </nav>
+
 
         </div>
     </header>
@@ -79,32 +93,41 @@
             </div>
         </section>
 
-        <!-- Formacion-->
+
+        <!-- Formación -->
         <section class="formacion">
             <div class="contenedor">
 
                 <h2>Formación</h2>
 
-                <div class="lista-formacion">
+                <ul class="lista-formacion">
 
-                    <article class="formacion-item">
-                        <h3>Máster en UX/UI y Diseño Web</h3>
-                        <p>CEI · Escuela de Diseño y Marketing</p>
-                    </article>
+                    <li>
+                        <article class="formacion-item">
+                            <h3>Máster en UX/UI y Diseño Web</h3>
+                            <p>CEI · Escuela de Diseño y Marketing</p>
+                        </article>
+                    </li>
 
-                    <article class="formacion-item">
-                        <h3>Analista de Datos</h3>
-                        <p>Unicorn Academy · Bootcamp</p>
-                    </article>
+                    <li>
+                        <article class="formacion-item">
+                            <h3>Analista de Datos</h3>
+                            <p>Unicorn Academy · Bootcamp</p>
+                        </article>
+                    </li>
 
-                    <article class="formacion-item">
-                        <h3>Tecnicatura en Programación</h3>
-                        <p>Teclab · Instituto Técnico Superior</p>
-                    </article>
+                    <li>
+                        <article class="formacion-item">
+                            <h3>Tecnicatura en Programación</h3>
+                            <p>Teclab · Instituto Técnico Superior</p>
+                        </article>
+                    </li>
 
-                </div>
+                </ul>
             </div>
         </section>
+
+
 
         <!-- Conocimientos -->
         <section class="conocimientos">
@@ -112,34 +135,44 @@
 
                 <h2>Conocimientos y enfoque</h2>
 
-                <div class="lista-conocimientos">
+                <ul class="lista-conocimientos">
 
-                    <article class="conocimiento-item">
-                        <h3>Investigación UX</h3>
-                        <p>Comprender necesidades y explorar problemas.</p>
-                    </article>
+                    <li>
+                        <article class="conocimiento-item">
+                            <h3>Investigación UX</h3>
+                            <p>Comprender necesidades y explorar problemas.</p>
+                        </article>
+                    </li>
 
-                    <article class="conocimiento-item">
-                        <h3>Diseño UX/UI</h3>
-                        <p>Diseñar interfaces y prototipos con Figma.</p>
-                    </article>
+                    <li>
+                        <article class="conocimiento-item">
+                            <h3>Diseño UX/UI</h3>
+                            <p>Diseñar interfaces y prototipos con Figma.</p>
+                        </article>
+                    </li>
 
-                    <article class="conocimiento-item">
-                        <h3>Maquetación y desarrollo web</h3>
-                        <p>Trabajar con HTML, CSS y JavaScript.</p>
-                    </article>
+                    <li>
+                        <article class="conocimiento-item">
+                            <h3>Maquetación y desarrollo web</h3>
+                            <p>Trabajar con HTML, CSS y JavaScript.</p>
+                        </article>
+                    </li>
 
-                    <article class="conocimiento-item">
-                        <h3>Análisis de datos</h3>
-                        <p>Consultar datos con SQL y Power BI.</p>
-                    </article>
+                    <li>
+                        <article class="conocimiento-item">
+                            <h3>Análisis de datos</h3>
+                            <p>Consultar datos con SQL y Power BI.</p>
+                        </article>
+                    </li>
 
-                </div>
+                </ul>
             </div>
         </section>
 
-        <!-- Enlaces-->
-        <section class="ver-trabajos">
+
+
+        <!-- Navegación a otras paginas -->
+        <nav class="ver-trabajos" aria-label="Navegación de regreso">
             <div class="contenedor">
 
                 <a href="index.html">← Volver al inicio</a>
@@ -149,9 +182,10 @@
                 </a>
 
             </div>
-        </section>
+        </nav>
 
     </main>
+
 
     <!-- Footer-->
     <footer class="footer">

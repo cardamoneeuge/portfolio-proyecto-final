@@ -1,15 +1,18 @@
 # PEC 4
 
+
 ## Descripción
 
-En esta PEC estoy empezando a maquetar  a partir del diseño realizado en Figma .
+En esta PEC estoy maquetando mi portfolio a partir del diseño realizado en Figma.
 
-Por ahora trabajé la estructura HTML y la distribución de las cajas con CSS.
+Trabajé la estructura HTML, la distribución de las secciones con CSS y la adaptación de las páginas a diferentes tamaños de pantalla.
+
 
 ## Herramientas utilizadas
 
 - HTML
 - CSS
+
 
 ## Páginas realizadas
 
@@ -17,12 +20,26 @@ Por ahora trabajé la estructura HTML y la distribución de las cajas con CSS.
 
 **Sobre mí:** incluye mi presentación, formación y conocimientos.
 
+**B600 Banca Digital:** página de detalle con el objetivo, el proceso y el resultado del proyecto.
+
+**Análisis de Datos · SQL:** página de detalle con contenido pendiente de desarrollar.
+
+**Visualización de Datos · Power BI:** página de detalle con contenido pendiente de desarrollar.
+
+
+
 ## Estructura de carpetas
 
-- `index.html` y `sobre-mi.html`: páginas de la web.
-- `css/main.css`: estilos de las páginas.
-- `assets/img`: imágenes utilizadas.
-- `assets/icons`: carpeta preparada para los iconos.
+- `index.html`: página de inicio.
+- `sobre-mi.html`: página de presentación y formación.
+- `detalle-b600.html`: detalle del proyecto B600.
+- `detalle-sql.html`: detalle del proyecto SQL.
+- `detalle-powerbi.html`: detalle del proyecto de visualización de  datos con Power BI.
+- `css/main.css`: estilos generales y responsive.
+- `assets/img`: imágenes de los proyectos y del portfolio.
+- `assets/icons`: carpeta de iconos.
+- `assets/favicon.png`: icono de la pestaña del navegador.
+
 
 ## Maquetación
 
@@ -34,13 +51,15 @@ También  añadi algunos colores y estilos básicos segun la referencia de figma
 
 Trabajé con una cabecera, un menú de navegación, tarjetas para los proyectos y un pie de página.
 
+
 ## Cambios pendientes
 
-En esta primera  parte empecé con la estructura y la distribución del contenido. Todavia faltan algunos detalles visuales.
+La estructura principal del portfolio ya está maquetada en HTML y CSS.
 
-Los enlaces de las tarjetas de proyectos son provisionales. Por ahora están preparados en el HTML, pero las páginas a las que dirigirán se desarrollarán más adelante.
+El proyecto B600 tiene su página de detalle, mientras que los proyectos de SQL y Power BI todavía tienen contenido provisional.
 
-También tengo pendiente incorporar las figuras geométricas de la sección Habilidades de la página de Inicio. Mi idea es realizarlas más adelante utilizando ayuda de IA
+Queda pendiente completar esos proyectos y seguir realizando ajustes visuales y responsive cuando sea necesario.
+
 
 ## Navegación
 
@@ -54,9 +73,13 @@ flowchart
 
 Proyectos y Contacto son secciones dentro de Inicio.
 
+
 ## Próximos pasos
 
-Continuar con las páginas de detalle, completar los elementos visuales pendientes y seguir ajustando la maquetación respecto wireframes de figma.
+Completar el contenido de los proyectos SQL y Power BI.
+
+Revisar los últimos detalles de maquetación y responsive para mantener la fidelidad al diseño realizado en Figma.
+
 
 
 

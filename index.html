@@ -5,15 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio de María Eugenia. Diseño UX/UI, investigación y datos.">
-
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="María Eugenia | Portfolio">
+    <meta property="og:description" content="Portfolio de María Eugenia. Diseño UX/UI, investigación y datos.">
     <title>María Eugenia | Portfolio</title>
 
-    <!-- Tipografia -->
+    <!-- Tipo -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- CSS -->
+
     <link rel="stylesheet" href="css/main.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
 </head>
+
+
 
 <body>
 
@@ -24,12 +32,15 @@
             <a href="index.html" class="logo">MARÍA EUGENIA</a>
 
 
-            <nav class="menu" aria-label="Menú principal">
 
-                <a href="index.html" aria-current="page">Inicio</a>
-                <a href="sobre-mi.html">Sobre mí</a>
-                <a href="index.html#proyectos">Proyectos</a>
-                <a href="index.html#contacto">Contacto</a>
+            <!-- Menu de navegación  -->
+            <nav class="menu" aria-label="Menú principal">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Inicio</a></li>
+                    <li><a href="sobre-mi.html">Sobre mí</a></li>
+                    <li><a href="index.html#proyectos">Proyectos</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
             </nav>
 
 
@@ -114,70 +125,83 @@
                     </p>
                 </div>
 
-                <!-- Proyecto B600 -->
-                <article class="tarjeta-proyecto">
+                <ul class="lista-proyectos">
+
+                    <!-- Proyecto B600 -->
+                    <li>
+                        <article class="tarjeta-proyecto">
 
 
-                    <!-- Imagen del proyecto B600 -->
-                    <img src="assets/img/b600-home.png" alt="Diseño de la página principal de B600 Banca Digital">
+                            <!-- Imagen del proyecto B600 -->
+                            <img src="assets/img/b600-home.png"
+                                alt="Diseño de la página principal de B600 Banca Digital">
 
 
-                    <div class="proyecto-info">
-                        <div>
-                            <h3>Banca B600</h3>
+                            <div class="proyecto-info">
+                                <div>
+                                    <h3>Banca B600</h3>
 
-                            <p>
-                                Una experiencia bancaria más clara
-                                para acompañar las decisiones
-                                del día a día.
-                            </p>
+                                    <p>
+                                        Una experiencia bancaria más clara
+                                        para acompañar las decisiones
+                                        del día a día.
+                                    </p>
 
-                            <p>HERRAMIENTAS</p>
-                            <p>Figma Make Figma Design</p>
-                        </div>
+                                    <p>HERRAMIENTAS</p>
+                                    <p>Figma Make Figma Design</p>
+                                </div>
 
-                        <a href="detalle-b600.html" class="enlace">
-                            VER PROYECTO →
-                        </a>
-                    </div>
+                                <a href="detalle-b600.html" class="enlace">
+                                    VER PROYECTO →
+                                </a>
+                            </div>
 
-                </article>
+                        </article>
+                    </li>
 
-                <!-- Proyecto 2 -->
-                <article class="tarjeta-proyecto">
+                    <!-- Proyecto 2 -->
+                    <li>
+                        <article class="tarjeta-proyecto">
 
-                    <div class="imagen-pendiente"></div>
+                            <!-- Imagen de ejemplo del Proyecto 2 -->
+                            <img src="assets/img/proyecto2.png" alt="Imagen ilustrativa del Proyecto 2">
 
-                    <div class="proyecto-info">
-                        <div>
-                            <h3>Proyecto 2</h3>
-                            <p>Proyecto pendiente</p>
-                        </div>
+                            <div class="proyecto-info">
+                                <div>
+                                    <h3>Análisis de Datos · SQL</h3>
+                                    <p>Proyecto pendiente</p>
+                                </div>
 
-                        <a href="detalle-proyecto2.html" class="enlace">
-                            VER PROYECTO →
-                        </a>
-                    </div>
+                                <a href="detalle-sql.html" class="enlace">
+                                    VER PROYECTO →
+                                </a>
+                            </div>
 
-                </article>
+                        </article>
+                    </li>
 
-                <!-- Proyecto 3 -->
-                <article class="tarjeta-proyecto">
+                    <!-- Proyecto 3 -->
+                    <li>
+                        <article class="tarjeta-proyecto">
 
-                    <div class="imagen-pendiente"></div>
+                            <!-- Imagen de ejemplo del Proyecto 2 -->
+                            <!-- Imagen de ejemplo del Proyecto 3 -->
+                            <img src="assets/img/proyecto3.png" alt="Imagen ilustrativa del Proyecto 3">
 
-                    <div class="proyecto-info">
-                        <div>
-                            <h3>Proyecto 3</h3>
-                            <p>Proyecto pendiente</p>
-                        </div>
+                            <div class="proyecto-info">
+                                <div>
+                                    <h3>Visualización de Datos · Power BI</h3>
+                                    <p>Proyecto pendiente</p>
+                                </div>
 
-                        <a href="detalle-proyecto3.html" class="enlace">
-                            VER PROYECTO →
-                        </a>
-                    </div>
+                                <a href="detalle-powerbi.html" class="enlace">
+                                    VER PROYECTO →
+                                </a>
+                            </div>
 
-                </article>
+                        </article>
+                    </li>
+                </ul>
 
             </div>
         </section>
@@ -194,9 +218,10 @@
                 <h2>Cómo pienso cada proyecto</h2>
 
                 <!-- Contenedor de las cuatro habilidades -->
-                <div class="pasos">
+                <ul class="pasos">
 
-                    <!-- Habilidad 01: Explorar -->
+                <!-- Habilidad 01: Explorar -->
+                <li>
                     <article class="paso">
 
                         <span>01</span>
@@ -216,8 +241,10 @@
                         </p>
 
                     </article>
+                </li>
 
-                    <!-- Habilidad 02: Interpretar -->
+                <!-- Habilidad 02: Interpretar -->
+                <li>
                     <article class="paso">
 
                         <span>02</span>
@@ -237,50 +264,55 @@
                         </p>
 
                     </article>
+                </li>
 
-                    <!-- Habilidad 03: Dar forma -->
-                    <article class="paso">
+                <!-- Habilidad 03: Dar forma -->
+                    <li>
+                        <article class="paso">
 
-                        <span>03</span>
+                            <span>03</span>
 
-                        <!-- Figura geométrica de Dar forma -->
-                        <div class="figura figura-dar-forma" aria-hidden="true">
-                            <span class="rombo-exterior"></span>
-                            <span class="rombo-interior"></span>
-                            <span class="linea-vertical"></span>
-                        </div>
+                            <!-- Figura geométrica de Dar forma -->
+                            <div class="figura figura-dar-forma" aria-hidden="true">
+                                <span class="rombo-exterior"></span>
+                                <span class="rombo-interior"></span>
+                                <span class="linea-vertical"></span>
+                            </div>
 
-                        <h3>Dar forma</h3>
+                            <h3>Dar forma</h3>
 
-                        <p>
-                            Transformar los hallazgos en propuestas
-                            y experiencias digitales.
-                        </p>
+                            <p>
+                                Transformar los hallazgos en propuestas
+                                y experiencias digitales.
+                            </p>
 
-                    </article>
+                        </article>
+                    </li>
 
                     <!-- Habilidad 04: Comprobar -->
-                    <article class="paso">
+                    <li>
+                        <article class="paso">
 
-                        <span>04</span>
+                            <span>04</span>
 
-                        <!-- Figura geométrica de Comprobar -->
-                        <div class="figura figura-comprobar" aria-hidden="true">
-                            <span class="circulo"></span>
-                            <span class="rombo"></span>
-                            <span class="linea-horizontal"></span>
-                        </div>
+                            <!-- Figura geométrica de Comprobar -->
+                            <div class="figura figura-comprobar" aria-hidden="true">
+                                <span class="circulo"></span>
+                                <span class="rombo"></span>
+                                <span class="linea-horizontal"></span>
+                            </div>
 
-                        <h3>Comprobar</h3>
+                            <h3>Comprobar</h3>
 
-                        <p>
-                            Evaluar las soluciones y mejorarlas
-                            a partir de los resultados.
-                        </p>
+                            <p>
+                                Evaluar las soluciones y mejorarlas
+                                a partir de los resultados.
+                            </p>
 
-                    </article>
+                        </article>
+                    </li>
 
-                </div>
+                    </ul>
 
             </div>
         </section>

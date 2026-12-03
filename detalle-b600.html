@@ -5,17 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+
     <!-- Descripción de la página -->
     <meta name="description" content="Detalle del proyecto B600 Banca Digital.">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="B600 | María Eugenia">
+    <meta property="og:description" content="Detalle del proyecto B600 Banca Digital.">
 
     <!-- Título de la pestaña del navegador -->
     <title>B600 | María Eugenia</title>
 
-    <!-- Tipografía Inter -->
+
+    <!-- Tipo -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- CSS del portfolio -->
     <link rel="stylesheet" href="css/main.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+
 </head>
 
 <body class="pagina-b600">
@@ -29,13 +40,19 @@
                 MARÍA EUGENIA
             </a>
 
-            <!-- Menú de navegación -->
+
+            <!-- Menú de navegación  -->
             <nav class="menu" aria-label="Menú principal">
-                <a href="index.html">Inicio</a>
-                <a href="sobre-mi.html">Sobre mí</a>
-                <a href="index.html#proyectos">Proyectos</a>
-                <a href="index.html#contacto">Contacto</a>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="sobre-mi.html">Sobre mí</a></li>
+                    <li>
+                        <a href="index.html#proyectos" class="menu-activo" aria-current="page">Proyectos</a>
+                    </li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
             </nav>
+
 
         </div>
     </header>
@@ -47,7 +64,7 @@
         <section class="detalle-proyecto">
             <div class="contenedor">
 
-               
+
 
 
                 <!-- Presentación del proyecto B600 -->
@@ -98,12 +115,11 @@
                     <h2>Hacer que la información importante
                         sea fácil de encontrar</h2>
 
-                    <p>
-                        El objetivo de B600 es organizar la
-                        información bancaria para facilitar
-                        la consulta de datos y las operaciones
-                        cotidianas de los usuarios.
-                    </p>
+
+                    <p>El punto de partida tenía demasiada información al mismo tiempo. El objetivo fue ordenarla,
+                        destacar lo esencial y crear un recorrido que cualquier persona pudiera seguir sin
+                        instrucciones.</p>
+
 
                 </section>
 
@@ -122,36 +138,31 @@
                         <article class="detalle-paso">
                             <span>01</span>
                             <h3>Observar</h3>
-                            <p>
-                                Analizar las necesidades de los
-                                usuarios y comprender qué
-                                información necesitan encontrar.
-                            </p>
+
+                            <p>Revisé el contenido, el objetivo y las páginas de referencia.</p>
+
                         </article>
 
                         <!-- Segunda etapa -->
                         <article class="detalle-paso">
                             <span>02</span>
                             <h3>Organizar</h3>
-                            <p>
-                                Estructurar los contenidos para
-                                facilitar la navegación y la
-                                comprensión de la información.
-                            </p>
+
+                            <p>Separé la información por temas y definí un recorrido sencillo.</p>
+
                         </article>
 
                         <!-- Tercera etapa -->
                         <article class="detalle-paso">
                             <span>03</span>
                             <h3>Construir</h3>
-                            <p>
-                                Desarrollar una propuesta visual
-                                clara, sencilla y coherente
-                                con las necesidades detectadas.
-                            </p>
+
+                            <p>Preparé el prototipo, comprobé los enlaces y ajusté la versión móvil.</p>
+
                         </article>
 
                     </div>
+
 
 
                 </section>
@@ -164,31 +175,32 @@
                     <h2>Una página más ordenada, directa
                         y fácil de recorrer</h2>
 
-                    <p>
-                        El resultado es una propuesta de banca digital
-                        con una organización clara de los contenidos,
-                        que facilita la consulta de información
-                        y la navegación.
-                    </p>
+
 
                 </section>
+
+                <!-- Enlace al prototipo de B600 en Figma -->
+                <a href="https://www.figma.com/make/MGLmMHpoLBwoX9i2ZlL8MQ/Alta-fidelidad-proyecto-m%C3%A1ster?fullscreen=1&amp;t=S5bOisKdZNe3Kdyt-1&amp;code-node-id=0-6"
+                    class="b600-enlace-figma" target="_blank" rel="noopener noreferrer">
+                    VER PROTOTIPO EN FIGMA ↗
+                </a>
 
                 <!-- Imagen del resultado de B600 -->
                 <div class="b600-imagen-resultado">
                     <img src="assets/img/b600-overview.png" alt="Panel de resumen de B600 Banca Digital">
                 </div>
 
-                
             </div>
         </section>
+
 
         <!-- Navegación al siguiente proyecto -->
         <section class="siguiente-proyecto">
             <div class="contenedor">
 
-                <a href="detalle-proyecto2.html" class="siguiente-enlace">
+                <a href="detalle-sql.html" class="siguiente-enlace">
                     <span>SIGUIENTE PROYECTO</span>
-                    <h2>Proyecto 2 →</h2>
+                    <h2>Análisis de Datos · SQL →</h2>
                 </a>
 
             </div>

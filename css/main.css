@@ -3,6 +3,11 @@
    --blanco: #F2F2F2;
    --gris: #585959;
    --gris-claro: #BFBFBF;
+   --gris-medio: #8C8C8C;
+   --gris-figuras: #777777;
+   --gris-proyectos: #9B9B97;
+   --gris-footer: #999994;
+   --gris-borde: #D0D0D0;
 }
 
 
@@ -15,6 +20,7 @@
 
 body {
    font-family: "Inter";
+   font-size: 100%;
    background-color: var(--oscuro);
    color: var(--blanco);
 }
@@ -40,17 +46,17 @@ img {
 
 
 .etiqueta {
-   font-size: 12px;
-   margin-bottom: 25px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 25px;
 }
-
 
 .boton {
    display: inline-block;
    padding: 15px 25px;
    background-color: var(--blanco);
    color: var(--oscuro);
-   font-size: 14px;
+   font-size: 0.875rem;
 }
 
 
@@ -72,15 +78,24 @@ img {
 
 
 .logo {
-   font-size: 18px;
+   font-size: 1.125rem;
    font-weight: 700;
 }
 
 
+
+/* Menú de navegación */
 .menu {
+   font-size: 0.875rem;
+}
+
+/* Lista de enlaces del menú */
+.menu ul {
    display: flex;
    gap: 30px;
-   font-size: 14px;
+   list-style: none;
+   padding: 0;
+   margin: 0;
 }
 
 
@@ -102,7 +117,7 @@ img {
 
 
 .portada h1 span {
-   color: #8C8C8C;
+   color: var(--gris-medio);
 }
 
 
@@ -199,9 +214,14 @@ img {
 .encabezado-proyectos p {
    max-width: 400px;
    line-height: 1.6;
-   color: #8C8C8C;
+   color: var(--gris-medio);
 }
 
+/* Lista de proyectos */
+.lista-proyectos {
+   list-style: none;
+   padding: 0;
+}
 
 .tarjeta-proyecto {
    margin-bottom: 70px;
@@ -236,7 +256,7 @@ img {
 
 
 .proyecto-info p {
-   color: #9B9B97;
+   color: var(--gris-proyectos);
    line-height: 1.6;
    margin-bottom: 12px;
 }
@@ -273,6 +293,8 @@ img {
    display: grid;
    grid-template-columns: repeat(4, 1fr);
    gap: 30px;
+   list-style: none;
+   padding: 0;
 }
 
 
@@ -369,11 +391,12 @@ img {
 }
 
 
+/* Texto del footer */
 .footer p {
    font-size: 12px;
-   color: var(--gris-claro);
+   font-weight: 400;
+   color: var(--gris-footer);
 }
-
 
 
 
@@ -431,10 +454,17 @@ img {
    }
 
 
+
+   /* Menu de navegación en movil */
    .menu {
-      flex-wrap: wrap;
+      font-size: 0.75rem;
+   }
+
+   .menu ul {
+      flex-wrap: nowrap;
       gap: 15px;
    }
+
 
 
    .portada {
@@ -562,11 +592,13 @@ img {
    display: flex;
    flex-direction: column;
    gap: 30px;
+   list-style: none;
+   padding: 0;
 }
 
 
 .formacion-item {
-   border-top: 1px solid #BFBFBF;
+   border-top: 1px solid var(--gris-claro);
    padding-top: 15px;
 }
 
@@ -590,11 +622,13 @@ img {
    display: flex;
    flex-direction: column;
    gap: 25px;
+   list-style: none;
+   padding: 0;
 }
 
 
 .conocimiento-item {
-   border-top: 1px solid #BFBFBF;
+   border-top: 1px solid var(--gris-claro);
    padding-top: 15px;
 }
 
@@ -636,17 +670,17 @@ img {
 }
 
 
+
 /* Fondo de página Sobre mí */
-
-
 .pagina-sobre-mi {
-   background-color: #F2F2F2;
-   color: #090D0B;
+   background-color: var(--blanco);
+   color: var(--oscuro);
 }
 
 
+
 .pagina-sobre-mi .header {
-   background-color: #F2F2F2;
+   background-color: var(--blanco);
 }
 
 
@@ -660,6 +694,43 @@ img {
    color: var(--oscuro);
 }
 
+/* Fondo de Proyecto 2 y Proyecto 3 */
+.pagina-proyecto2,
+.pagina-proyecto3 {
+   background-color: var(--blanco);
+   color: var(--oscuro);
+}
+
+
+
+/* Menú de navegación de las páginas de proyectos */
+.pagina-b600 .menu,
+.pagina-proyecto2 .menu,
+.pagina-proyecto3 .menu {
+   font-size: 13px;
+   font-weight: 400;
+   color: var(--oscuro);
+}
+
+/* Separación entre enlaces en las páginas de proyectos */
+.pagina-b600 .menu ul,
+.pagina-proyecto2 .menu ul,
+.pagina-proyecto3 .menu ul {
+   gap: 30px;
+}
+
+
+
+
+/* Subrayado de Proyectos en las páginas de detalle */
+.pagina-b600 .menu-activo,
+.pagina-proyecto2 .menu-activo,
+.pagina-proyecto3 .menu-activo {
+   border-bottom: 1px solid var(--oscuro);
+   padding-bottom: 8px;
+}
+
+
 
 /* Título y descripción en dos columnas */
 .detalle-presentacion {
@@ -669,12 +740,18 @@ img {
    align-items: center;
 }
 
-/* Descripción de B600 */
-.pagina-b600 .detalle-presentacion p {
-    max-width: 380px;
-    font-size: 14px;
-    line-height: 1.6;
+
+/* Descripción de las páginas de proyectos */
+.pagina-b600 .detalle-presentacion p,
+.pagina-proyecto2 .detalle-presentacion p,
+.pagina-proyecto3 .detalle-presentacion p {
+   max-width: 380px;
+   font-size: 16px;
+   font-weight: 400;
+   line-height: 1.6;
+   color: var(--gris);
 }
+
 
 /* Datos del proyecto B600 en tres columnas */
 .detalle-datos {
@@ -684,26 +761,34 @@ img {
    margin: 50px 0 60px;
 }
 
+
 /* Marco de la imagen principal */
 .detalle-imagen {
-    padding: 1px;
-    border: 1px solid #D0D0D0;
+   padding: 1px;
+   border: 1px solid var(--gris-borde);
+   aspect-ratio: 16 / 9;
 }
 
-/* Imagen principal del proyecto B600 */
+/* Imágenes principales de los proyectos */
 .detalle-imagen img {
-    width: 100%;
-    height: auto;
+   width: 100%;
+   height: 100%;
+   object-fit: contain;
 }
 
-/* Texto de los datos del proyecto */
+
+/* Valores de los datos del proyecto */
 .detalle-datos p {
-   font-size: 12px;
+   font-size: 14px;
+   font-weight: 400;
+   color: var(--oscuro);
 }
 
-/* Etiquetas de cada dato */
+/* Etiquetas de los datos de B600 */
 .detalle-datos .etiqueta {
-   font-size: 10px;
+   font-size: 12px;
+   font-weight: 400;
+   color: var(--gris);
    margin-bottom: 10px;
 }
 
@@ -718,17 +803,19 @@ img {
    margin-top: 100px;
 }
 
-/* Etiqueta del objetivo */
+/* Etiqueta OBJETIVO */
 .b600-objetivo .etiqueta {
    grid-row: 1 / 3;
+   font-size: 12px;
+   font-weight: 700;
 }
 
 
 /* Título del objetivo */
 .b600-objetivo h2 {
-    font-size: 36px;
-    font-weight: 500;
-    margin: 0 0 20px;
+   font-size: 32px;
+   font-weight: 500;
+   margin: 0 0 20px;
 }
 
 
@@ -760,13 +847,29 @@ img {
    margin-top: 100px;
 }
 
+
 /* Etiqueta RESULTADO */
 .b600-resultado .etiqueta {
    grid-row: 1 / 3;
+   color: var(--gris);
 }
 
-/* Título del resultado */
+
+/* Etiquetas de Proyecto 2 */
+.pagina-proyecto2 .b600-objetivo .etiqueta,
+.pagina-proyecto2 .b600-proceso .etiqueta,
+.pagina-proyecto2 .b600-resultado .etiqueta {
+   color: var(--oscuro);
+   font-size: 12px;
+   font-weight: 700;
+}
+
+
+/* Título de Resultado */
 .b600-resultado h2 {
+   font-size: 32px;
+   font-weight: 500;
+   color: var(--oscuro);
    margin: 0 0 20px;
 }
 
@@ -778,16 +881,42 @@ img {
 
 /* Espacio antes de la imagen del resultado */
 .b600-imagen-resultado {
-   margin-top: 60px;
+   margin-top: 20px;
 }
 
 
-/* Imagen del resultado de B600 */
-.b600-imagen-resultado img {
-    width: 100%;
-    height: auto;
+
+/* Imágenes de prototipo de B600 y Proyecto 2 */
+.b600-imagen-resultado img,
+.pagina-proyecto2 .proyecto-prototipo img {
+   display: block;
+   width: 100%;
+   aspect-ratio: 16 / 9;
+   object-fit: contain;
 }
 
+
+
+/* Enlace al prototipo de B600 */
+.b600-enlace-figma {
+   display: inline-block;
+   font-size: 12px;
+   font-weight: 700;
+   color: var(--gris);
+   border-bottom: 1px solid var(--gris);
+   padding-bottom: 8px;
+}
+
+/* Texto VER PROTOTIPO de Proyecto 2 */
+.pagina-proyecto2 .proyecto-prototipo-titulo {
+   display: inline-block;
+   font-size: 12px;
+   font-weight: 700;
+   color: var(--oscuro);
+   border-bottom: 1px solid var(--oscuro);
+   padding-bottom: 8px;
+   margin: 32px 0 20px;
+}
 
 /* Espaciado general de la sección */
 .detalle-proyecto {
@@ -795,12 +924,15 @@ img {
 }
 
 
-/* Título principal de B600 */
-.pagina-b600 .detalle-proyecto h1 {
-    font-size: 64px;
-    font-weight: 500;
-    letter-spacing: -0.04em;
-    margin: 0;
+
+/* Títulos principales de B600, Proyecto 2 y Proyecto 3 */
+.pagina-b600 .detalle-proyecto h1,
+.pagina-proyecto2 .detalle-proyecto h1,
+.pagina-proyecto3 .detalle-proyecto h1 {
+   font-size: 64px;
+   font-weight: 500;
+   letter-spacing: -0.04em;
+   margin: 0;
 }
 
 
@@ -818,15 +950,14 @@ img {
 }
 
 
-/* Subrayado del enlace Volver a proyectos */
+/* Enlace Volver a proyectos */
 .volver-proyectos .enlace {
    display: inline-block;
+   font-size: 14px;
+   font-weight: 400;
    border-bottom: 1px solid var(--oscuro);
    padding-bottom: 8px;
 }
-
-
-
 
 
 
@@ -838,10 +969,32 @@ img {
    margin-top: 0px;
 }
 
+/* Títulos de Observar, Organizar y Construir */
+.detalle-paso h3 {
+   font-size: 26px;
+   font-weight: 500;
+}
+
 /* Espacio superior de cada etapa */
 .detalle-paso {
    padding-top: 20px;
 }
+
+
+
+/* Textos descriptivos de los proyectos */
+.b600-objetivo>p:not(.etiqueta),
+.detalle-paso p,
+.pagina-proyecto2 .b600-proceso p,
+.pagina-proyecto2 .b600-resultado>p:not(.etiqueta),
+.pagina-proyecto3 .b600-proceso p,
+.pagina-proyecto3 .b600-resultado>p:not(.etiqueta) {
+   font-size: 16px;
+   font-weight: 400;
+   color: var(--gris);
+}
+
+
 
 
 /* Números de las etapas de B600 */
@@ -868,71 +1021,91 @@ img {
 
 /* Título del siguiente proyecto */
 .siguiente-enlace h2 {
-   font-size:28px;
+   font-size: 32px;
    font-weight: 500;
+   color: var(--blanco);
    margin: 15px 0 0;
 }
 
-/* Espaciado de B600 en móvil */
-.detalle-proyecto {
-    padding: 50px 0;
-}
 
-.b600-objetivo,
-.b600-proceso,
-.b600-resultado {
-    margin-top: 60px;
-}
-
-
-/* Adaptación de B600 para móvil */
+/* Adaptación de B600 y Proyecto 2 para móvil */
 @media (max-width: 600px) {
 
-    /* Presentación */
-    .detalle-presentacion {
-        grid-template-columns: 1fr;
-    }
+   /* Espaciado general en móvil */
+   .detalle-proyecto {
+      padding: 40px 0 30px;
+   }
 
-    /* Título principal de B600 en móvil */
-.pagina-b600 .detalle-proyecto h1 {
-    font-size: 40px;
+   /* Separación entre secciones en móvil */
+   .b600-objetivo,
+   .b600-proceso,
+   .b600-resultado {
+      margin-top: 80px;
+   }
+
+
+   /* Presentación de B600 en móvil */
+   .detalle-presentacion {
+      grid-template-columns: 1fr;
+      gap: 20px;
+   }
+
+
+
+   /* Títulos de los proyectos en móvil */
+   .pagina-b600 .detalle-proyecto h1,
+   .pagina-proyecto2 .detalle-proyecto h1,
+   .pagina-proyecto3 .detalle-proyecto h1 {
+      font-size: 40px;
+   }
+
+
+   /* Datos del proyecto en una columna */
+   .detalle-datos {
+      grid-template-columns: 1fr;
+      gap: 30px;
+      margin-bottom: 60px;
+   }
+
+   /* Objetivo y Resultado */
+   .b600-objetivo,
+   .b600-resultado {
+      grid-template-columns: 1fr;
+      gap: 20px;
+   }
+
+   .b600-objetivo .etiqueta,
+   .b600-resultado .etiqueta {
+      grid-row: auto;
+   }
+
+   .b600-objetivo>p:not(.etiqueta),
+   .b600-resultado>p:not(.etiqueta) {
+      grid-column: auto;
+   }
+
+   /* Cómo lo hice */
+   .b600-proceso {
+      grid-template-columns: 1fr;
+      gap: 20px;
+   }
+
+   /* Tres etapas en vertical */
+   .detalle-pasos {
+      grid-template-columns: 1fr;
+      gap: 30px;
+   }
+
+   /* Títulos de Objetivo y Resultado en móvil */
+   .b600-objetivo h2 {
+      font-size: 32px;
+   }
+
+   .b600-resultado h2 {
+      font-size: 28px;
+   }
 }
 
-    /* Datos del proyecto */
-    .detalle-datos {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    /* Objetivo y Resultado */
-    .b600-objetivo,
-    .b600-resultado {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .b600-objetivo .etiqueta,
-    .b600-resultado .etiqueta {
-        grid-row: auto;
-    }
-
-    .b600-objetivo > p:not(.etiqueta),
-    .b600-resultado > p:not(.etiqueta) {
-        grid-column: auto;
-    }
-
-    /* Cómo lo hice */
-    .b600-proceso {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    /* Tres etapas en vertical */
-    .detalle-pasos {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-}
 
 
 
@@ -952,7 +1125,7 @@ img {
    position: absolute;
    width: 120px;
    height: 120px;
-   border: 1px solid #777777;
+   border: 1px solid var(--gris-figuras);
    border-radius: 50%;
    top: 15px;
    left: 10px;
@@ -963,7 +1136,7 @@ img {
    position: absolute;
    width: 85px;
    height: 85px;
-   border: 1px solid #777777;
+   border: 1px solid var(--gris-figuras);
    transform: rotate(45deg);
    top: 32px;
    left: 27px;
@@ -974,7 +1147,7 @@ img {
    position: absolute;
    width: 1px;
    height: 150px;
-   background-color: #777777;
+   background-color: var(--gris-figuras);
    top: 0;
    left: 70px;
 }
@@ -985,7 +1158,7 @@ img {
    position: absolute;
    width: 90px;
    height: 90px;
-   border: 1px solid #777777;
+   border: 1px solid var(--gris-figuras);
    transform: rotate(-15deg);
    top: 30px;
    left: 25px;
@@ -995,7 +1168,7 @@ img {
    position: absolute;
    width: 1px;
    height: 150px;
-   background-color: #777777;
+   background-color: var(--gris-figuras);
    transform: rotate(30deg);
    top: 0;
    left: 70px;
@@ -1007,7 +1180,7 @@ img {
    position: absolute;
    width: 110px;
    height: 110px;
-   border: 1px solid #777777;
+   border: 1px solid var(--gris-figuras);
    transform: rotate(45deg);
    top: 20px;
    left: 15px;
@@ -1017,7 +1190,7 @@ img {
    position: absolute;
    width: 78px;
    height: 78px;
-   border: 1px solid #777777;
+   border: 1px solid var(--gris-figuras);
    transform: rotate(45deg);
    top: 36px;
    left: 31px;
@@ -1029,7 +1202,72 @@ img {
    position: absolute;
    width: 140px;
    height: 1px;
-   background-color: #777777;
+   background-color: var(--gris-figuras);
    top: 75px;
    left: 0;
+}
+
+
+
+
+
+/* Adaptación de B600 para tablet */
+@media (min-width: 601px) and (max-width: 1024px) {
+
+
+   /* Títulos de los proyectos en iPad */
+   .pagina-b600 .detalle-proyecto h1,
+   .pagina-proyecto2 .detalle-proyecto h1,
+   .pagina-proyecto3 .detalle-proyecto h1 {
+      font-size: 48px;
+   }
+
+
+   /* Título y descripción uno debajo del otro */
+   .detalle-presentacion {
+      grid-template-columns: 1fr;
+      gap: 20px;
+   }
+
+   /* Espacio superior en iPad */
+   .detalle-proyecto {
+      padding-top: 50px;
+   }
+
+   /* Cómo lo hice: dar más espacio a las tres etapas */
+   .b600-proceso {
+      grid-template-columns: 20% 1fr;
+      gap: 24px;
+   }
+
+   /* Etapas adaptadas al ancho disponible */
+   .detalle-pasos {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+      gap: 20px;
+   }
+
+   /* Objetivo y Resultado en iPad */
+   .b600-objetivo,
+   .b600-resultado {
+      grid-template-columns: 20% 1fr;
+      column-gap: 24px;
+   }
+
+   /* Títulos de las tres etapas en iPad */
+   .detalle-paso h3 {
+      font-size: 22px;
+   }
+
+   /* Títulos de Objetivo y Resultado en iPad */
+   .b600-objetivo h2,
+   .b600-resultado h2 {
+      font-size: clamp(30px, 4vw, 36px);
+      font-weight: 500;
+      line-height: 1.15;
+      color: var(--oscuro);
+   }
+
+
+
+
 }
