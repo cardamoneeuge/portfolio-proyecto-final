@@ -1067,8 +1067,43 @@ img {
     height: 24px;
 }
 
+/* Lightbox de B600 */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    background-color: #090D0BE6;
+}
 
+/* Lightbox oculto */
+.lightbox[hidden] {
+    display: none;
+}
 
+/* Imagen ampliada del lightbox */
+#lightbox-imagen {
+    max-width: 90%;
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Botón para cierre del  lightbox */
+.lightbox-cerrar {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    background: none;
+    border: none;
+    color: var(--blanco);
+    font-size: 32px;
+    cursor: pointer;
+}
 /* Imágenes de prototipo de B600 y Proyecto 2 */
 .b600-imagen-resultado img,
 .pagina-proyecto2 .proyecto-prototipo img {
@@ -1458,6 +1493,26 @@ img {
    }
 
 
+}
 
+/* Botón volver arriba */
+.volver-arriba {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 100;
+    width: 44px;
+    height: 44px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--blanco);
+    border: 1px solid var(--gris);
+    border-radius: 50%;
+    cursor: pointer;
+}
 
+.volver-arriba img {
+    width: 20px;
+    aspect-ratio: 1 / 1;
 }
