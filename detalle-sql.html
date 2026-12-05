@@ -20,8 +20,11 @@
     <!-- Tipo -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- CSS del portfolio -->
+
     <link rel="stylesheet" href="css/main.css">
+    <!-- Javascript del menú móvil -->
+    <script src="js/interacciones.js" defer></script>
+
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -39,9 +42,15 @@
                 MARÍA EUGENIA
             </a>
 
+            <!-- Botón del menú móvil -->
+            <button class="menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false"
+                aria-controls="menu-principal">
+                <img src="assets/icons/menu.svg" alt="" aria-hidden="true">
+            </button>
+
 
             <!-- Menú de navegación  -->
-            <nav class="menu" aria-label="Menú principal">
+            <nav class="menu" id="menu-principal" aria-label="Menú principal">
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
                     <li><a href="sobre-mi.html">Sobre mí</a></li>

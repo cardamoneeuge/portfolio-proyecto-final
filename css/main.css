@@ -46,9 +46,9 @@ img {
 
 
 .etiqueta {
-    font-size: 0.75rem;
-    font-weight: 700;
-    margin-bottom: 25px;
+   font-size: 0.75rem;
+   font-weight: 700;
+   margin-bottom: 25px;
 }
 
 .boton {
@@ -87,6 +87,11 @@ img {
 /* Menú de navegación */
 .menu {
    font-size: 0.875rem;
+}
+
+/* Botón del menú hamburguesa */
+.menu-toggle {
+   display: none;
 }
 
 /* Lista de enlaces del menú */
@@ -135,6 +140,9 @@ img {
    font-size: 16px;
    line-height: 1.6;
    color: var(--gris-claro);
+   min-width: 0;
+   width: 100%;
+   overflow-wrap: break-word;
 }
 
 
@@ -259,8 +267,33 @@ img {
    color: var(--gris-proyectos);
    line-height: 1.6;
    margin-bottom: 12px;
+   max-width: 400px;
 }
 
+/* Herramientas de cada proyecto */
+.proyecto-herramientas {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* Texto herramientas */
+.proyecto-herramientas > span:first-child {
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--gris-medio);
+    margin-right: 4px;
+}
+
+/* Etiquetas de herramientas */
+.herramienta {
+    border: 1px solid var(--gris);
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--gris-claro);
+}
 
 .proyecto-info .enlace {
    align-self: flex-start;
@@ -350,18 +383,28 @@ img {
    font-weight: 500;
 }
 
-
+/* Ancho de la sección Contacto */
 .contacto-enlaces {
    width: 350px;
 }
 
-
 .contacto-enlaces a {
-   display: block;
+   display: flex;
+   align-items: center;
+   gap: 12px;
    padding: 20px 0;
    border-top: 1px solid var(--gris);
+   width: 100%;
 }
 
+
+
+
+/* Iconos de los enlaces de contacto */
+.contacto-enlaces img {
+   width: 16px;
+   height: 16px;
+}
 
 .contacto-enlaces a:last-child {
    border-bottom: 1px solid var(--gris);
@@ -447,9 +490,12 @@ img {
 @media (max-width: 600px) {
 
 
+   /* Cabecera en móvil */
    .header .contenedor {
-      flex-direction: column;
-      align-items: flex-start;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
       gap: 20px;
    }
 
@@ -460,8 +506,33 @@ img {
       font-size: 0.75rem;
    }
 
+   /* Mostrar el botón hamburguesa en móvil */
+   .menu-toggle {
+      display: block;
+      background: none;
+      border: none;
+      cursor: pointer;
+   }
+
+   /* Tamaño del icono hamburguesa */
+   .menu-toggle img {
+      width: 24px;
+      height: 24px;
+   }
+
+   /* Navegación móvil inicialmente oculta */
+   .menu {
+      display: none;
+      width: 100%;
+   }
+
+   /* Navegación visible al abrir el menú */
+   .menu.is-open {
+      display: block;
+   }
+
    .menu ul {
-      flex-wrap: nowrap;
+      flex-direction: column;
       gap: 15px;
    }
 
@@ -473,9 +544,8 @@ img {
 
 
    .portada h1 {
-      font-size: 40px;
+      font-size: clamp(24px, 8vw, 40px);
    }
-
 
    .portada-info,
    .encabezado-proyectos,
@@ -558,13 +628,18 @@ img {
 
 
 .presentacion-texto h1 {
-   font-size: 40px;
-   margin-bottom: 20px;
+    font-size: 64px;
+    font-weight: 500;
+    color: var(--oscuro);
+    margin-bottom: 20px;
 }
 
 
 .presentacion-texto p {
    margin-bottom: 15px;
+   font-size: 16px;
+   font-weight: 400;
+   color: var(--gris);
 }
 
 
@@ -577,7 +652,7 @@ img {
 
 /* Fromacion  */
 .formacion {
-   padding: 40px 0;
+   padding: 40px 0 70px;
 }
 
 
@@ -597,12 +672,46 @@ img {
 }
 
 
+/* Elementos de formación */
 .formacion-item {
+   position: relative;
    border-top: 1px solid var(--gris-claro);
-   padding-top: 15px;
+   padding-top: 24px;
+   line-height: 1.5;
+   color: var(--gris);
 }
 
+.formacion-item p {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--gris);
+}
+/* Títulos de formación */
+.formacion-item h3 {
+    font-size: 32px;
+    font-weight: 500;
+    color: var(--oscuro);
+}
 
+/* Viñeta de cada estudio */
+.formacion-item::before {
+   content: "";
+   position: absolute;
+   width: 6px;
+   height: 6px;
+   background-color: var(--oscuro);
+   border-radius: 50%;
+   left: -12px;
+   top: 29px;
+}
+
+/* Fechas de formación */
+.fecha-formacion {
+   font-size: 12px;
+   font-weight: 400;
+   color: var(--gris);
+   margin-bottom: 8px;
+}
 
 
 /* Conocimientos */
@@ -617,19 +726,48 @@ img {
    gap: 40px;
 }
 
+.formacion .etiqueta,
+.conocimientos .etiqueta {
+   color: var(--gris);
+}
+
 
 .lista-conocimientos {
    display: flex;
    flex-direction: column;
-   gap: 25px;
+   gap: 32px;
    list-style: none;
    padding: 0;
 }
 
 
+/* Distribución de los conocimientos */
 .conocimiento-item {
+   display: grid;
+   grid-template-columns: 40px 1fr 1.5fr;
+   gap: 20px;
+   align-items: start;
    border-top: 1px solid var(--gris-claro);
-   padding-top: 15px;
+   padding-top: 24px;
+   padding-bottom: 16px;
+   line-height: 1.6;
+}
+
+.conocimiento-item h3 {
+   font-size: 24px;
+   font-weight: 500;
+   color: var(--oscuro);
+}
+/* Descripciones de conocimientos */
+.conocimiento-item p {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--gris);
+}
+
+.lista-formacion li:first-child .formacion-item,
+.lista-conocimientos li:first-child .conocimiento-item {
+   border-top: none;
 }
 
 
@@ -646,6 +784,11 @@ img {
    justify-content: space-between;
 }
 
+/* Botón Ver proyectos en Sobre mí */
+.pagina-sobre-mi .ver-trabajos .boton {
+   background-color: var(--oscuro);
+   color: var(--blanco);
+}
 
 
 /* Adaptacion basica  movil */
@@ -666,6 +809,18 @@ img {
    .formacion .contenedor,
    .conocimientos .contenedor {
       grid-template-columns: 1fr;
+      gap: 20px;
+
+   }
+
+   /* Conocimientos en movil */
+   .conocimiento-item {
+      grid-template-columns: 30px 1fr;
+      gap: 12px;
+   }
+
+   .conocimiento-item p {
+      grid-column: 2;
    }
 }
 
@@ -683,6 +838,13 @@ img {
    background-color: var(--blanco);
 }
 
+/* Icono del menú en Sobre mí */
+.pagina-sobre-mi .menu-toggle img,
+.pagina-b600 .menu-toggle img,
+.pagina-proyecto2 .menu-toggle img,
+.pagina-proyecto3 .menu-toggle img {
+    filter: brightness(0);
+}
 
 
 /* DETALLE DEL PROYECTO B600 */
@@ -855,13 +1017,13 @@ img {
 }
 
 
-/* Etiquetas de Proyecto 2 */
-.pagina-proyecto2 .b600-objetivo .etiqueta,
-.pagina-proyecto2 .b600-proceso .etiqueta,
-.pagina-proyecto2 .b600-resultado .etiqueta {
-   color: var(--oscuro);
+/* Etiquetas de Objetivo, proceso y resultado */
+.b600-objetivo .etiqueta,
+.b600-proceso .etiqueta,
+.b600-resultado .etiqueta {
    font-size: 12px;
    font-weight: 700;
+   color: var(--gris);
 }
 
 
@@ -884,6 +1046,27 @@ img {
    margin-top: 20px;
 }
 
+/* Controles de la galería */
+.galeria-controles {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 12px;
+}
+
+/* Botones de la galería */
+.galeria-controles button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Iconos de navegación */
+.galeria-controles img {
+    width: 24px;
+    height: 24px;
+}
+
 
 
 /* Imágenes de prototipo de B600 y Proyecto 2 */
@@ -895,6 +1078,12 @@ img {
    object-fit: contain;
 }
 
+/* Imágenes de la galería B600 */
+#imagen-galeria {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+}
 
 
 /* Enlace al prototipo de B600 */
@@ -907,8 +1096,9 @@ img {
    padding-bottom: 8px;
 }
 
-/* Texto VER PROTOTIPO de Proyecto 2 */
-.pagina-proyecto2 .proyecto-prototipo-titulo {
+/* Texto VER PROTOTIPO de SQL y Power BI */
+.pagina-proyecto2 .proyecto-prototipo-titulo,
+.pagina-proyecto3 .proyecto-prototipo-titulo {
    display: inline-block;
    font-size: 12px;
    font-weight: 700;

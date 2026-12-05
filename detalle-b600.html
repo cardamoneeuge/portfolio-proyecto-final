@@ -21,8 +21,11 @@
     <!-- Tipo -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- CSS del portfolio -->
+
     <link rel="stylesheet" href="css/main.css">
+
+    <!-- JavaScript del menú móvil -->
+    <script src="js/interacciones.js" defer></script>
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -40,9 +43,14 @@
                 MARÍA EUGENIA
             </a>
 
+            <!-- Botón para abrir y cerrar el menú móvil -->
+            <button class="menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false"
+                aria-controls="menu-principal">
+                <img src="assets/icons/menu.svg" alt="" aria-hidden="true">
+            </button>
 
-            <!-- Menú de navegación  -->
-            <nav class="menu" aria-label="Menú principal">
+            <!-- Menu de navegación  -->
+            <nav class="menu" id="menu-principal" aria-label="Menú principal">
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
                     <li><a href="sobre-mi.html">Sobre mí</a></li>
@@ -187,7 +195,19 @@
 
                 <!-- Imagen del resultado de B600 -->
                 <div class="b600-imagen-resultado">
-                    <img src="assets/img/b600-overview.png" alt="Panel de resumen de B600 Banca Digital">
+                    <img id="imagen-galeria" src="assets/img/b600-overview.png"
+                        alt="Panel de resumen de B600 Banca Digital">
+
+                    <!-- Controles de la galería -->
+                    <div class="galeria-controles">
+                        <button type="button" id="galeria-anterior" aria-label="Imagen anterior">
+                            <img src="assets/icons/arrow-left.svg" alt="" aria-hidden="true">
+                        </button>
+                        <span id="galeria-contador" aria-live="polite">1 / 2</span>
+                        <button type="button" id="galeria-siguiente" aria-label="Imagen siguiente">
+                            <img src="assets/icons/arrow-right.svg" alt="" aria-hidden="true">
+                        </button>
+                    </div>
                 </div>
 
             </div>

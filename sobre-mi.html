@@ -21,6 +21,9 @@
 
     <link rel="stylesheet" href="css/main.css">
 
+    <!-- Javascript del menú móvil -->
+    <script src="js/interacciones.js" defer></script>
+
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/favicon.png">
 
@@ -36,9 +39,14 @@
                 MARÍA EUGENIA
             </a>
 
+            <!-- Botón para abrir y cerrar el menú móvil -->
+            <button class="menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false"
+                aria-controls="menu-principal">
+                <img src="assets/icons/menu.svg" alt="" aria-hidden="true">
+            </button>
 
             <!-- Menú de navegación  -->
-            <nav class="menu" aria-label="Menú principal">
+            <nav class="menu" id="menu-principal" aria-label="Menú principal">
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
                     <li><a href="sobre-mi.html" aria-current="page">Sobre mí</a></li>
@@ -98,12 +106,13 @@
         <section class="formacion">
             <div class="contenedor">
 
-                <h2>Formación</h2>
+                <h2 class="etiqueta">01 / FORMACIÓN</h2>
 
                 <ul class="lista-formacion">
 
                     <li>
                         <article class="formacion-item">
+                            <p class="fecha-formacion">2025 — Actualidad</p>
                             <h3>Máster en UX/UI y Diseño Web</h3>
                             <p>CEI · Escuela de Diseño y Marketing</p>
                         </article>
@@ -111,6 +120,7 @@
 
                     <li>
                         <article class="formacion-item">
+                            <p class="fecha-formacion">Abr. 2024 — Feb. 2025</p>
                             <h3>Analista de Datos</h3>
                             <p>Unicorn Academy · Bootcamp</p>
                         </article>
@@ -118,6 +128,7 @@
 
                     <li>
                         <article class="formacion-item">
+                            <p class="fecha-formacion">May. 2022 — Abr. 2024</p>
                             <h3>Tecnicatura en Programación</h3>
                             <p>Teclab · Instituto Técnico Superior</p>
                         </article>
@@ -133,35 +144,43 @@
         <section class="conocimientos">
             <div class="contenedor">
 
-                <h2>Conocimientos y enfoque</h2>
+                <h2 class="etiqueta">02 / CONOCIMIENTOS Y ENFOQUE</h2>
 
                 <ul class="lista-conocimientos">
 
                     <li>
                         <article class="conocimiento-item">
+                            <span class="numero-conocimiento">01</span>
                             <h3>Investigación UX</h3>
-                            <p>Comprender necesidades y explorar problemas.</p>
+                            <p>Comprender las necesidades de los usuarios, explorar problemas y buscar información que
+                                ayude a tomar decisiones de diseño.</p>
+                            </p>
                         </article>
                     </li>
 
                     <li>
                         <article class="conocimiento-item">
+                            <span class="numero-conocimiento">02</span>
                             <h3>Diseño UX/UI</h3>
-                            <p>Diseñar interfaces y prototipos con Figma.</p>
+                            <p>Organizar contenidos, diseñar recorridos y crear interfaces y prototipos con Figma.</p>
                         </article>
                     </li>
 
                     <li>
                         <article class="conocimiento-item">
+                            <span class="numero-conocimiento">03</span>
                             <h3>Maquetación y desarrollo web</h3>
-                            <p>Trabajar con HTML, CSS y JavaScript.</p>
+                            <p>Llevar diseños a la web utilizando HTML, CSS y JavaScript, cuidando la estructura y la
+                                experiencia de uso.</p>
                         </article>
                     </li>
 
                     <li>
                         <article class="conocimiento-item">
-                            <h3>Análisis de datos</h3>
-                            <p>Consultar datos con SQL y Power BI.</p>
+                            <span class="numero-conocimiento">04</span>
+                            <h3>Análisis y consulta de datos</h3>
+                            <p>Explorar y consultar datos con SQL y Power BI para identificar patrones y obtener
+                                información útil.</p>
                         </article>
                     </li>
 
@@ -177,8 +196,8 @@
 
                 <a href="index.html">← Volver al inicio</a>
 
-                <a href="index.html#proyectos">
-                    Ver proyectos
+                <a href="index.html#proyectos" class="boton">
+                    VER PROYECTOS →
                 </a>
 
             </div>

@@ -11,11 +11,14 @@
     <meta property="og:description" content="Portfolio de María Eugenia. Diseño UX/UI, investigación y datos.">
     <title>María Eugenia | Portfolio</title>
 
-    <!-- Tipo -->
+    <!-- Tipografia -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 
     <link rel="stylesheet" href="css/main.css">
+
+
+    <script src="js/interacciones.js" defer></script>
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -31,10 +34,14 @@
 
             <a href="index.html" class="logo">MARÍA EUGENIA</a>
 
-
+            <!-- Boton para abrir y cerrar el menú movil -->
+            <button class="menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false"
+                aria-controls="menu-principal">
+                <img src="assets/icons/menu.svg" alt="" aria-hidden="true">
+            </button>
 
             <!-- Menu de navegación  -->
-            <nav class="menu" aria-label="Menú principal">
+            <nav class="menu" id="menu-principal" aria-label="Menú principal">
                 <ul>
                     <li><a href="index.html" aria-current="page">Inicio</a></li>
                     <li><a href="sobre-mi.html">Sobre mí</a></li>
@@ -147,8 +154,11 @@
                                         del día a día.
                                     </p>
 
-                                    <p>HERRAMIENTAS</p>
-                                    <p>Figma Make Figma Design</p>
+                                    <div class="proyecto-herramientas">
+                                        <span>HERRAMIENTAS</span>
+                                        <span class="herramienta">Figma Make</span>
+                                        <span class="herramienta">Figma Design</span>
+                                    </div>
                                 </div>
 
                                 <a href="detalle-b600.html" class="enlace">
@@ -163,13 +173,17 @@
                     <li>
                         <article class="tarjeta-proyecto">
 
-                            <!-- Imagen de ejemplo del Proyecto 2 -->
+                            <!-- Imagen de ejemplo del Proyecto 2 de SQL-->
                             <img src="assets/img/proyecto2.png" alt="Imagen ilustrativa del Proyecto 2">
 
                             <div class="proyecto-info">
                                 <div>
                                     <h3>Análisis de Datos · SQL</h3>
                                     <p>Proyecto pendiente</p>
+                                    <div class="proyecto-herramientas">
+                                        <span>HERRAMIENTAS</span>
+                                        <span class="herramienta">SQL</span>
+                                    </div>
                                 </div>
 
                                 <a href="detalle-sql.html" class="enlace">
@@ -192,6 +206,10 @@
                                 <div>
                                     <h3>Visualización de Datos · Power BI</h3>
                                     <p>Proyecto pendiente</p>
+                                    <div class="proyecto-herramientas">
+                                        <span>HERRAMIENTAS</span>
+                                        <span class="herramienta">Power BI</span>
+                                    </div>
                                 </div>
 
                                 <a href="detalle-powerbi.html" class="enlace">
@@ -220,53 +238,53 @@
                 <!-- Contenedor de las cuatro habilidades -->
                 <ul class="pasos">
 
-                <!-- Habilidad 01: Explorar -->
-                <li>
-                    <article class="paso">
+                    <!-- Habilidad 01: Explorar -->
+                    <li>
+                        <article class="paso">
 
-                        <span>01</span>
+                            <span>01</span>
 
-                        <!-- Figura geométrica de Explorar -->
-                        <div class="figura figura-explorar" aria-hidden="true">
-                            <span class="circulo"></span>
-                            <span class="rombo"></span>
-                            <span class="linea-vertical"></span>
-                        </div>
+                            <!-- Figura geométrica de Explorar -->
+                            <div class="figura figura-explorar" aria-hidden="true">
+                                <span class="circulo"></span>
+                                <span class="rombo"></span>
+                                <span class="linea-vertical"></span>
+                            </div>
 
-                        <h3>Explorar</h3>
+                            <h3>Explorar</h3>
 
-                        <p>
-                            Comprender el contexto, las personas
-                            y sus necesidades.
-                        </p>
+                            <p>
+                                Comprender el contexto, las personas
+                                y sus necesidades.
+                            </p>
 
-                    </article>
-                </li>
+                        </article>
+                    </li>
 
-                <!-- Habilidad 02: Interpretar -->
-                <li>
-                    <article class="paso">
+                    <!-- Habilidad 02: Interpretar -->
+                    <li>
+                        <article class="paso">
 
-                        <span>02</span>
+                            <span>02</span>
 
-                        <!-- Figura geométrica de Interpretar -->
-                        <div class="figura figura-interpretar" aria-hidden="true">
-                            <span class="circulo"></span>
-                            <span class="cuadrado-inclinado"></span>
-                            <span class="linea-diagonal"></span>
-                        </div>
+                            <!-- Figura geométrica de Interpretar -->
+                            <div class="figura figura-interpretar" aria-hidden="true">
+                                <span class="circulo"></span>
+                                <span class="cuadrado-inclinado"></span>
+                                <span class="linea-diagonal"></span>
+                            </div>
 
-                        <h3>Interpretar</h3>
+                            <h3>Interpretar</h3>
 
-                        <p>
-                            Analizar información e identificar
-                            patrones y oportunidades.
-                        </p>
+                            <p>
+                                Analizar información e identificar
+                                patrones y oportunidades.
+                            </p>
 
-                    </article>
-                </li>
+                        </article>
+                    </li>
 
-                <!-- Habilidad 03: Dar forma -->
+                    <!-- Habilidad 03: Dar forma -->
                     <li>
                         <article class="paso">
 
@@ -312,7 +330,7 @@
                         </article>
                     </li>
 
-                    </ul>
+                </ul>
 
             </div>
         </section>
@@ -328,14 +346,20 @@
                     <h2>¿Hablamos?</h2>
 
                     <div class="contacto-enlaces">
+
+                        <!-- Enlace a GitHub -->
                         <a href="https://github.com/cardamoneeuge" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/icons/github.svg" alt="" aria-hidden="true">
                             GitHub
                         </a>
 
+                        <!-- Enlace a LinkedIn -->
                         <a href="https://www.linkedin.com/in/maria-eugenia-cardamone/" target="_blank"
                             rel="noopener noreferrer">
+                            <img src="assets/icons/linkedin.svg" alt="" aria-hidden="true">
                             LinkedIn
                         </a>
+
                     </div>
 
                 </div>

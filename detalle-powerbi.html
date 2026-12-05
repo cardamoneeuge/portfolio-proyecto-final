@@ -20,6 +20,8 @@
 
     <!-- CSS del portfolio -->
     <link rel="stylesheet" href="css/main.css">
+    <!-- JavaScript del menú móvil -->
+    <script src="js/interacciones.js" defer></script>
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -35,9 +37,15 @@
                 MARÍA EUGENIA
             </a>
 
+            <!-- Botón del menú móvil -->
+            <button class="menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false"
+                aria-controls="menu-principal">
+                <img src="assets/icons/menu.svg" alt="" aria-hidden="true">
+            </button>
+
 
             <!-- Menu de navegación  -->
-            <nav class="menu" aria-label="Menú principal">
+            <nav class="menu" id="menu-principal" aria-label="Menú principal">
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
                     <li><a href="sobre-mi.html">Sobre mí</a></li>
@@ -61,7 +69,7 @@
 
 
 
-               <!-- Presentación del proyecto Power BI -->
+                <!-- Presentación del proyecto Power BI -->
                 <div class="detalle-presentacion">
 
                     <h1>Visualización de Datos · Power BI</h1>
@@ -72,7 +80,34 @@
 
                 </div>
 
+                <!-- Datos generales del proyecto Power BI -->
+                <div class="detalle-datos">
 
+                    <!-- Áreas aplicadas -->
+                    <div>
+                        <p class="etiqueta">ÁREAS APLICADAS</p>
+                        <p>Por definir</p>
+                    </div>
+
+                    <!-- Tipo de proyecto -->
+                    <div>
+                        <p class="etiqueta">TIPO DE PROYECTO</p>
+                        <p>Por definir</p>
+                    </div>
+
+                    <!-- Herramientas utilizadas -->
+                    <div>
+                        <p class="etiqueta">HERRAMIENTAS</p>
+                        <p>Por definir</p>
+                    </div>
+
+                </div>
+
+                <!-- Imagen principal del proyecto Power BI -->
+                <div class="detalle-imagen">
+                    <img src="assets/img/proyecto3.png"
+                        alt="Imagen provisional del proyecto de visualización de datos con Power BI">
+                </div>
 
                 <!-- OBJETIVO DE POWER BI -->
                 <section class="b600-objetivo">
@@ -94,7 +129,19 @@
                     <p>Contenido pendiente de desarrollar</p>
                 </section>
 
+                <!-- Espacio reservado para el futuro prototipo de Power BI -->
+                <div class="proyecto-prototipo">
 
+                    <!-- Título del prototipo -->
+                    <p class="proyecto-prototipo-titulo">
+                        VER PROTOTIPO ↗
+                    </p>
+
+                    <!-- Imagen provisional del dashboard -->
+                    <img src="assets/img/dashboard.png"
+                        alt="Dashboard provisional de visualización de datos con Power BI">
+
+                </div>
 
 
             </div>
