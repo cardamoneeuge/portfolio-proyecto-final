@@ -1,3 +1,10 @@
+/*
+ * Estilos del portfolio personal.
+ * Se organizan los colores, los estilos generales, las secciones
+ * y las adaptaciones para tablet y móvil.
+ */
+
+/* Variables de color compartidas por todas las páginas */
 :root {
    --oscuro: #090D0B;
    --blanco: #F2F2F2;
@@ -11,6 +18,7 @@
 }
 
 
+/* Reinicia los márgenes y mantiene un cálculo uniforme de los tamaños */
 * {
    margin: 0;
    padding: 0;
@@ -18,6 +26,7 @@
 }
 
 
+/* Define la tipografía y los colores generales del sitio */
 body {
    font-family: "Inter";
    font-size: 100%;
@@ -26,18 +35,21 @@ body {
 }
 
 
+/* Evita que los enlaces hereden estilos diferentes en cada navegador */
 a {
    color: inherit;
    text-decoration: none;
 }
 
 
+/* Hace que las imágenes se adapten al ancho del contenedor */
 img {
    display: block;
    max-width: 100%;
 }
 
 
+/* Mantiene la misma anchura máxima y alineación entre secciones */
 .contenedor {
    width: 90%;
    max-width: 1320px;
@@ -45,12 +57,14 @@ img {
 }
 
 
+/* Estilo compartido por los pequeños títulos de las secciones */
 .etiqueta {
    font-size: 0.75rem;
    font-weight: 700;
    margin-bottom: 25px;
 }
 
+/* Estilo base de los enlaces que se presentan como botones */
 .boton {
    display: inline-block;
    padding: 15px 25px;
@@ -195,7 +209,7 @@ img {
 
 
 
-/* Proyecctos*/
+/* Proyectos: tarjetas, imágenes y enlaces de detalle */
 
 
 .proyectos {
@@ -305,7 +319,7 @@ img {
 
 
 
-/* Habilidades*/
+/* Habilidades: distribución de los cuatro pasos */
 
 
 .proceso {
@@ -413,7 +427,7 @@ img {
 
 
 
-/* footer*/
+/* Footer común a las diferentes páginas del portfolio */
 
 
 
@@ -443,7 +457,7 @@ img {
 
 
 
-/* Responsive*/
+/* Adaptación a tablet: ajusta tamaños y distribución sin cambiar el diseño */
 
 
 @media (max-width: 768px) {
@@ -484,7 +498,7 @@ img {
 
 
 
-/* responsive mobile*/
+/* Adaptación móvil de la portada, navegación y secciones principales */
 
 
 @media (max-width: 600px) {
@@ -600,7 +614,7 @@ img {
 
 
 
-/* Sobre mi*/
+/* Estilos específicos de la página Sobre mí */
 
 
 /* Presentación: texto e imagen */
@@ -650,7 +664,7 @@ img {
 
 
 
-/* Fromacion  */
+/* Formación académica en la página Sobre mí */
 .formacion {
    padding: 40px 0 70px;
 }
@@ -791,7 +805,7 @@ img {
 }
 
 
-/* Adaptacion basica  movil */
+/* Adaptación móvil de la página Sobre mí */
 @media (max-width: 600px) {
 
 
@@ -1334,8 +1348,7 @@ img {
 
 
 
-/* FIGURAS GEOMÉTRICAS - HABILIDADES
-*/
+/* Figuras geométricas decorativas de la sección Habilidades */
 
 /* Contenedor general de cada figura */
 .figura {
@@ -1495,7 +1508,7 @@ img {
 
 }
 
-/* Botón volver arriba */
+/* Botón flotante que JavaScript muestra al desplazarse por la página */
 .volver-arriba {
     position: fixed;
     right: 24px;
