@@ -35,8 +35,8 @@
 
         // Imágenes que forman parte de la galería.
         const imagenes = [
-            "assets/img/b600-overview.png",
-            "assets/img/b600-overview2.png"
+            "assets/img/b600-overview.webp",
+            "assets/img/b600-overview2.webp"
         ];
 
         // Guarda la posición de la imagen que se está mostrando.
