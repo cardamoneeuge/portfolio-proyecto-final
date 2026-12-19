@@ -12,24 +12,29 @@
     // MENU DE NAVEGACIÓN MOVIL
 
     // Seleccionamos el botón y el menú para controlar su apertura.
-    const botonMenu = document.querySelector(".menu-toggle");
-    const menu = document.querySelector(".menu");
+    const botonMenu = document.querySelector(".Header-menuToggle");
+    const menu = document.querySelector(".Header-menu");
 
     // Comprobamos que los elementos existan antes de añadir eventos.
     if (botonMenu && menu) {
 
-        // Permite abrir y cerrar el menú y actualizar su estado accesible.
-        botonMenu.addEventListener("click", () => {
+        // Abre y cierra el menú móvil.
+        const handleMenuClick = () => {
             const abierto = menu.classList.toggle("is-open");
             botonMenu.setAttribute("aria-expanded", String(abierto));
-        });
+        };
+
+        botonMenu.addEventListener("click", handleMenuClick);
     }
 
 
     // GALERÍA DE IMAGENES DEL PROYECTO B600
 
-    const imagenGaleria = document.querySelector("#imagen-galeria");
+    // Selecciona el contenedor de la galería.
+    const contenedorGaleria = document.querySelector(".CasoEstudio-imagenResultado");
 
+    // Busca la imagen únicamente dentro de ese contenedor.
+    const imagenGaleria = contenedorGaleria?.querySelector("#imagen-galeria");
     // La galería solo se ejecuta en las páginas donde existe.
     if (imagenGaleria) {
 
@@ -43,9 +48,9 @@
         let imagenActual = 0;
 
         // Elementos utilizados para navegar por la galería.
-        const botonAnterior = document.querySelector("#galeria-anterior");
-        const botonSiguiente = document.querySelector("#galeria-siguiente");
-        const contadorGaleria = document.querySelector("#galeria-contador");
+        const botonAnterior = contenedorGaleria.querySelector("#galeria-anterior");
+        const botonSiguiente = contenedorGaleria.querySelector("#galeria-siguiente");
+        const contadorGaleria = contenedorGaleria.querySelector("#galeria-contador");
 
         // Actualiza la imagen visible y el contador de la galería.
         const mostrarImagen = () => {
@@ -54,95 +59,121 @@
         };
 
         // Muestra la imagen anterior y vuelve al final si es necesario.
-        botonAnterior.addEventListener("click", () => {
+        const handleAnteriorClick = () => {
             imagenActual = (imagenActual - 1 + imagenes.length) % imagenes.length;
             mostrarImagen();
-        });
+        };
 
         // Muestra la siguiente imagen y vuelve al principio al terminar.
-        botonSiguiente.addEventListener("click", () => {
+        const handleSiguienteClick = () => {
             imagenActual = (imagenActual + 1) % imagenes.length;
             mostrarImagen();
-        });
+        };
+
+        // Asigna los eventos a los botones de la galería.
+        botonAnterior.addEventListener("click", handleAnteriorClick);
+        botonSiguiente.addEventListener("click", handleSiguienteClick);
 
 
         // LIGHTBOX DE LA GALERÍA
 
-        // Elementos necesarios para mostrar la imagen ampliada.
-        const lightbox = document.querySelector("#lightbox");
-        const imagenLightbox = document.querySelector("#lightbox-imagen");
+        // Busca el lightbox dentro de la galería.
+        const lightbox = contenedorGaleria.querySelector("#lightbox");
+
+        // Busca la imagen ampliada dentro del lightbox.
+        const imagenLightbox = lightbox.querySelector("#lightbox-imagen");
 
         // Abre el lightbox con la imagen seleccionada.
         // El foco pasa al botón de cierre para facilitar la navegación.
-        imagenGaleria.addEventListener("click", () => {
+        const handleAbrirLightbox = () => {
             imagenLightbox.src = imagenGaleria.src;
             imagenLightbox.alt = imagenGaleria.alt;
             lightbox.hidden = false;
             botonCerrar.focus();
-        });
+        };
+
+        // Asigna el evento a la imagen de la galería.
+        imagenGaleria.addEventListener("click", handleAbrirLightbox);
 
         // Permite abrir el lightbox usando Enter o la barra espaciadora.
-        imagenGaleria.addEventListener("keydown", (evento) => {
+        const handleGaleriaKeydown = (evento) => {
             if (evento.key === "Enter" || evento.key === " ") {
                 evento.preventDefault();
                 imagenGaleria.click();
             }
-        });
+        };
 
-        // Botón para cerrar la imagen ampliada.
-        const botonCerrar = document.querySelector(".lightbox-cerrar");
+        // Asigna el evento de teclado a la imagen.
+        imagenGaleria.addEventListener("keydown", handleGaleriaKeydown);
+
+        // Busca el botón de cierre dentro del lightbox.
+        const botonCerrar = lightbox.querySelector(".Lightbox-cerrar");
 
         // Cierra el lightbox y devuelve el foco a la galería.
-        botonCerrar.addEventListener("click", () => {
+        const handleCerrarLightbox = () => {
             lightbox.hidden = true;
             imagenGaleria.focus();
-        });
+        };
 
-        // Permite cerrar el lightbox al hacer clic fuera de la imagen.
-        lightbox.addEventListener("click", (evento) => {
+        // Asigna el evento al botón de cierre.
+        botonCerrar.addEventListener("click", handleCerrarLightbox);
+
+        /// Cierra el lightbox al hacer clic en el fondo oscuro.
+        const handleLightboxClick = (evento) => {
             if (evento.target === lightbox) {
-                lightbox.hidden = true;
-                imagenGaleria.focus();
+                handleCerrarLightbox();
             }
-        });
+        };
+
+        // Asigna el evento al fondo del lightbox.
+        lightbox.addEventListener("click", handleLightboxClick);
 
         // Controla el teclado mientras el lightbox está abierto.
         // Escape permite cerrarlo y Tab mantiene el foco en el botón de cierre.
-        document.addEventListener("keydown", (evento) => {
+        const handleLightboxKeydown = (evento) => {
             if (lightbox.hidden) return;
 
             if (evento.key === "Escape") {
-                lightbox.hidden = true;
-                imagenGaleria.focus();
+                handleCerrarLightbox();
             }
 
             if (evento.key === "Tab") {
                 evento.preventDefault();
                 botonCerrar.focus();
             }
-        });
+        };
+
+        // Asigna el evento de teclado.
+        document.addEventListener("keydown", handleLightboxKeydown);
     }
 
 
     // BOTÓN VOLVER ARRIBA
 
-    const botonVolverArriba = document.querySelector(".volver-arriba");
+    const botonVolverArriba = document.querySelector(".VolverArriba");
 
     // Solo se ejecuta cuando el botón existe en la página.
     if (botonVolverArriba) {
 
-        // Muestra el botón cuando el usuario ha bajado más de 300 píxeles.
-        window.addEventListener("scroll", () => {
-            botonVolverArriba.style.display = window.scrollY > 300 ? "flex" : "none";
-        });
+        // Muestra u oculta el botón según la posición del scroll.
+        const handleScroll = () => {
+            botonVolverArriba.classList.toggle("isVisible", window.scrollY > 300);
+        };
+
+        // Ejecuta la comprobación al cargar la página y al desplazarse.
+        handleScroll();
+        window.addEventListener("scroll", handleScroll);
 
         // Devuelve al usuario al inicio con desplazamiento suave.
-        botonVolverArriba.addEventListener("click", () => {
+        const handleVolverArribaClick = () => {
             window.scrollTo({
                 top: 0,
                 behavior: "smooth"
             });
-        });
+        };
+
+        // Asigna el evento al botón Volver arriba.
+        botonVolverArriba.addEventListener("click", handleVolverArribaClick);
     }
 })();
 
